@@ -40,6 +40,8 @@
   const dialogName = document.getElementById('pending-name');
   const altLink = document.getElementById('pending-alt');
   document.querySelectorAll('[data-pending-page]').forEach(link => link.addEventListener('click', e => {
+    // A página do Canguru já foi criada: não exibir o aviso de página pendente.
+    if (link.getAttribute('href') === 'canguru.html') return;
     e.preventDefault();
     dialogName.textContent = link.dataset.pendingPage;
     const alternativo = link.dataset.altUrl;

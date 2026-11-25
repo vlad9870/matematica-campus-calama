@@ -1,0 +1,89 @@
+/* Página interna — Concurso Canguru de Matemática Brasil
+   Estilos isolados para não alterar as outras páginas. */
+:root { --kang-navy:#0b304b; --kang-deep:#081e31; --kang-teal:#087a75; --kang-muted:#607388; }
+.kang-hero { position:relative; isolation:isolate; overflow:hidden; color:#fff; background:linear-gradient(117deg,#0a2b45 0%,#0e4059 57%,#0d5662 100%); padding:48px 0 72px; }
+.kang-hero::before { content:""; position:absolute; width:760px; height:760px; right:-270px; top:-395px; border-radius:50%; border:1px solid #ffffff2b; box-shadow:0 0 0 50px #ffffff0d,0 0 0 110px #ffffff08; pointer-events:none;z-index:-1; }
+.kang-hero-layout { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(320px,.8fr); align-items:center; gap:65px; }
+.kang-breadcrumb { display:flex;flex-wrap:wrap;gap:9px; margin:0 0 36px; color:#b8d8de; font-size:.85rem; }
+.kang-breadcrumb a { color:#e9f8fa; text-decoration:underline; text-underline-offset:4px; }
+.kang-eyebrow, .kang-section-kicker { color:var(--kang-teal); font-size:.75rem;letter-spacing:.15em; font-weight:800; margin:0 0 13px; }
+.kang-eyebrow { color:#9be1d8; }
+.kang-hero h1 { color:white; margin:0 0 20px; font-size:clamp(2.45rem,4.25vw,4.15rem); line-height:1.09; font-weight:760; letter-spacing:-.045em; }
+.kang-hero h1 span { color:#b2eadf; }
+.kang-hero-lead { max-width:600px;font-size:1.08rem;line-height:1.75;color:#d9ebed;margin:0 0 27px; }
+.kang-hero-actions {display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.kang-btn { display:inline-flex; align-items:center;justify-content:center; gap:16px; border-radius:9px; min-height:49px; padding:12px 22px;font-size:.87rem;line-height:1.32;font-weight:800;text-align:center;transition:transform .2s ease,box-shadow .2s ease; }
+.kang-btn:hover {transform:translateY(-2px);}
+.kang-btn-primary {background:#fff;color:#084454;box-shadow:0 9px 25px #001c2a33;}
+.kang-btn-ghost {border:1px solid #b9d6db8c;color:white;background:#ffffff14;}
+.kang-btn-dark {background:#0b304b;color:white;box-shadow:0 9px 18px #08293919; }
+.kang-brand-card { background:#fff; padding:23px 24px 18px; border-radius:17px; box-shadow:0 30px 70px #00192652; color:var(--kang-navy); }
+.kang-brand-caption { display:block; font-size:.6rem; font-weight:850; letter-spacing:.12em; color:#637b8a; text-align:center; }
+.kang-brand-card img {display:block; width:100%;max-width:380px; margin:12px auto 9px;height:auto; object-fit:contain;}
+.kang-brand-foot { padding-top:14px; border-top:1px solid #e8eef0; text-align:center; color:#49667a; font-size:.72rem; font-weight:700; }
+.kang-dot {display:inline-block;width:7px;height:7px;background:var(--kang-teal);border-radius:50%;margin-right:7px;}
+.kang-intro {background:#f8fbfc;padding:90px 0;}
+.kang-intro-grid { display:grid;grid-template-columns:minmax(0,1.3fr) minmax(290px,.82fr);align-items:start;gap:72px; }
+.kang-intro-text h2,.kang-campus h2,.kang-results h2,.kang-cta h2{margin:0 0 22px;color:#0b304b;line-height:1.2;letter-spacing:-.035em;font-size:clamp(1.85rem,2.6vw,2.7rem);}
+.kang-intro-text p:not(.kang-section-kicker){color:#506777;margin:0 0 17px;font-size:.99rem;line-height:1.88;}
+.kang-facts {border:1px solid #dce8e9;border-radius:17px;padding:24px 27px 18px;background:white;box-shadow:0 18px 40px #0b304b0a;}
+.kang-fact {display:grid;grid-template-columns:45px minmax(0,1fr);gap:13px;padding:12px 0 17px;}
+.kang-fact+.kang-fact {border-top:1px solid #edf1f3;padding-top:21px;}
+.kang-fact-icon{display:grid;place-items:center;border-radius:11px;background:#e7f4f1;color:#06746e;width:42px;height:42px;font-size:1.5rem;font-family:Georgia,serif;}
+.kang-fact strong {font-size:.95rem;color:#0d3248;}
+.kang-fact p {margin:4px 0 0;color:#607388;font-size:.8rem;line-height:1.55;}
+.kang-fact-note{font-size:.72rem;color:#728493;border-top:1px solid #eaf0f2;padding-top:18px;margin:6px 0 0;}
+.kang-fact-note a{color:#086e69;text-decoration:underline;}
+.kang-campus {background:linear-gradient(112deg,#0d3d55,#0c6370);color:#fff;padding:60px 0;}
+.kang-campus-layout{display:grid;grid-template-columns:120px minmax(0,1fr);gap:42px;align-items:center;}
+.kang-campus-emblem {display:flex;align-items:center;justify-content:center;flex-direction:column;width:113px;height:113px;border-radius:25px;border:1px solid #ffffff58;background:#ffffff12;color:#fff;}
+.kang-campus-emblem span{font-size:1.8rem;line-height:1;font-weight:900;letter-spacing:-.04em;}
+.kang-campus-emblem small{font-size:.56rem;letter-spacing:.2em;margin-top:7px;font-weight:750;}
+.kang-section-kicker-light{color:#a0e2d7;}
+.kang-campus h2{color:#fff;margin:0 0 12px;}
+.kang-campus p:not(.kang-section-kicker){color:#deedf0;font-size:.94rem;max-width:900px;margin:0;line-height:1.8;}
+.kang-results {padding:90px 0 95px;background:#f0f6f7;}
+.kang-results-head{display:flex;gap:28px;align-items:end;justify-content:space-between;margin-bottom:29px;}
+.kang-results h2{margin-bottom:12px;}
+.kang-results-lead{max-width:750px;font-size:.97rem;color:#5c7384;line-height:1.68;margin:0;}
+.kang-total {display:flex;align-items:center;gap:12px;border:1px solid #c8dedf;border-radius:12px;background:#ffffffc7;padding:11px 20px;white-space:nowrap;}
+.kang-total strong{font-size:2.7rem;line-height:1;color:#0a756f;}
+.kang-total span{font-size:.72rem;line-height:1.3;font-weight:750;color:#4c6a77;}
+.kang-chart-card{background:white;border:1px solid #dce7e9;border-radius:17px;box-shadow:0 18px 42px #0b304b0d;padding:28px 33px 20px;overflow:hidden;}
+.kang-chart-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid #edf1f2;}
+.kang-chart-head h3{color:#163d56;font-size:1.08rem;margin:0;line-height:1.35;}
+.kang-chart-head span{font-size:.72rem;color:#6c8290;}
+.kang-chart-scroll{width:100%;overflow-x:auto;overflow-y:hidden;outline-offset:3px;scrollbar-color:#9fc7cc #f5f9f9;}
+.kang-chart{display:block;width:100%;height:auto;min-width:620px;}
+.kang-tick{font-family:'Segoe UI',Arial,sans-serif;font-size:17px;fill:#647a89;}
+.kang-value{font-family:'Segoe UI',Arial,sans-serif;font-size:19px;font-weight:800;fill:#203e52;}
+.kang-year{font-family:'Segoe UI',Arial,sans-serif;font-size:21px;font-weight:800;fill:#234356;}
+.kang-axis-caption{font-family:'Segoe UI',Arial,sans-serif;font-size:14px;font-weight:600;fill:#6f8190;}
+.kang-chart-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:17px 24px;padding:3px 0 10px;}
+.kang-chart-legend span{display:flex;align-items:center;gap:9px;font-size:.78rem;color:#425e6c;font-weight:650;}
+.kang-chart-legend i{display:inline-block;background:var(--legend);width:13px;height:13px;border-radius:3px;}
+.kang-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:22px;}
+.kang-metric {display:flex;align-items:baseline;gap:10px;flex-wrap:wrap; background:#fff; border:1px solid #dce7e9;border-radius:13px;padding:20px 24px;}
+.kang-metric-year {font-size:.85rem;letter-spacing:.1em;font-weight:850;color:#087a75;margin-right:auto;}
+.kang-metric strong{font-size:2.2rem;line-height:1;color:#123c57;}
+.kang-metric>span:not(.kang-metric-year){font-size:.77rem;color:#607388;font-weight:700;}
+.kang-metric small{flex:0 0 100%;font-size:.78rem;color:#536d7b;line-height:1.55;}
+.kang-table-wrap{margin-top:26px;overflow-x:auto;border-radius:10px;border:1px solid #d5e3e7;}
+.kang-results-table{width:100%;border-collapse:collapse;background:white;font-size:.86rem;text-align:center;min-width:520px;}
+.kang-results-table caption{position:absolute;left:-10000px;}
+.kang-results-table th,.kang-results-table td{border-bottom:1px solid #e7eff1;padding:13px 12px;}
+.kang-results-table thead{background:#e7f0f1;color:#20485b;}
+.kang-results-table tbody th,.kang-results-table tfoot th{text-align:left;padding-left:23px;}
+.kang-results-table tfoot{background:#eaf7f3;font-weight:800;color:#0b524d;}
+.kang-results-table tfoot th,.kang-results-table tfoot td{border-bottom:0;}
+.kang-data-note{font-size:.73rem;margin:13px 0 0;color:#718592;}
+.kang-cta{padding:68px 0 77px;background:#e9f2f1;}
+.kang-cta-layout{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:50px;align-items:center;}
+.kang-cta h2{margin-bottom:13px;}
+.kang-cta p:not(.kang-section-kicker){margin:0;max-width:780px;color:#526b7b;font-size:.92rem;line-height:1.75;}
+.kang-cta-actions{display:flex;align-items:center;flex-direction:column;gap:14px;}
+.kang-cta-text-link{color:#006e69;font-size:.85rem;font-weight:760;text-decoration:underline;text-underline-offset:4px;}
+@media(max-width:980px){.kang-hero-layout{gap:30px;grid-template-columns:minmax(0,1fr) minmax(270px,.75fr);}.kang-intro-grid{gap:35px;}.kang-cta-layout{grid-template-columns:1fr;gap:23px;}.kang-cta-actions{align-items:flex-start;}}
+@media(max-width:750px){.kang-hero{padding:28px 0 52px;}.kang-hero-layout,.kang-intro-grid{grid-template-columns:1fr;}.kang-hero-layout{gap:36px;}.kang-breadcrumb{margin-bottom:28px;}.kang-brand-card{max-width:460px;width:100%;margin:auto;}.kang-intro,.kang-results{padding:60px 0 65px;}.kang-campus-layout{grid-template-columns:1fr;gap:17px;}.kang-campus-emblem{width:79px;height:79px;border-radius:18px;}.kang-campus-emblem span{font-size:1.35rem;}.kang-results-head{align-items:flex-start;flex-direction:column;}.kang-chart-card{padding:19px 15px 15px;}.kang-metrics{grid-template-columns:1fr;}.kang-cta{padding:55px 0;}}
+@media(max-width:390px){.kang-btn{width:100%;}.kang-hero-actions{flex-direction:column;align-items:stretch;}.kang-hero h1{font-size:2.2rem;}}
+@media(prefers-reduced-motion:reduce){.kang-btn{transition:none;}}
