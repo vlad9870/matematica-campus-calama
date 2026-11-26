@@ -1,0 +1,133 @@
+/* Página interna — OBMEP | Matemática Campus Calama
+   Estilos isolados: não altera outras páginas do portal. */
+:root { --ob-navy: #0b304b; --ob-teal: #087a75; --ob-muted: #607388; --ob-palegreen: #b5e7c5; }
+
+.ob-hero { position:relative; isolation:isolate; overflow:hidden; color:#fff; background:linear-gradient(117deg,#0a2b45 0%,#0e4059 57%,#0d5662 100%); padding:48px 0 70px; }
+.ob-hero::before { content:""; position:absolute; width:760px; height:760px; right:-270px; top:-395px; border-radius:50%; border:1px solid #ffffff2b; box-shadow:0 0 0 50px #ffffff0d,0 0 0 110px #ffffff08; pointer-events:none; z-index:-1; }
+.ob-hero-layout { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(320px,.8fr); align-items:center; gap:65px; }
+.ob-breadcrumb { display:flex; flex-wrap:wrap; gap:9px; margin:0 0 32px; color:#b8d8de; font-size:.85rem; }
+.ob-breadcrumb a { color:#e9f8fa; text-decoration:underline; text-underline-offset:4px; }
+.ob-eyebrow,.ob-section-kicker { color:var(--ob-teal); font-size:.75rem; letter-spacing:.15em; font-weight:800; margin:0 0 13px; }
+.ob-eyebrow { color:#9be1d8; }
+.ob-hero h1 { color:#fff; margin:0 0 18px; font-size:clamp(2.3rem,4.05vw,3.78rem); line-height:1.08; font-weight:760; letter-spacing:-.045em; }
+.ob-hero h1 span { color:#b2eadf; }
+.ob-hero-lead { max-width:625px; font-size:1.06rem; line-height:1.74; color:#d9ebed; margin:0 0 26px; }
+.ob-hero-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.ob-btn { display:inline-flex; align-items:center; justify-content:center; gap:16px; border-radius:9px; min-height:49px; padding:12px 22px; font-size:.87rem; line-height:1.32; font-weight:800; text-align:center; text-decoration:none; transition:transform .2s ease,box-shadow .2s ease; }
+.ob-btn:hover { transform:translateY(-2px); }
+.ob-btn:focus-visible { outline:3px solid #86e9cc; outline-offset:3px; }
+.ob-btn-primary { background:#fff; color:#084454; box-shadow:0 9px 25px #001c2a33; }
+.ob-btn-dark { background:#0b304b; color:#fff; box-shadow:0 9px 18px #08293919; }
+.ob-brand-card { background:#fff; padding:20px 24px 15px; border-radius:17px; box-shadow:0 30px 70px #00192652; color:var(--ob-navy); text-align:center; }
+.ob-brand-caption { display:block; font-size:.6rem; font-weight:850; letter-spacing:.115em; color:#637b8a; }
+.ob-brand-card img { display:block; width:auto; max-width:100%; height:270px; margin:12px auto 10px; object-fit:contain; }
+.ob-brand-foot { padding-top:14px; border-top:1px solid #e8eef0; text-align:center; color:#49667a; font-size:.72rem; font-weight:700; }
+.ob-dot { display:inline-block; width:7px; height:7px; background:var(--ob-teal); border-radius:50%; margin-right:7px; }
+
+.ob-intro { background:#f8fbfc; padding:72px 0 52px; }
+.ob-intro-grid { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(290px,.82fr); align-items:start; gap:72px; }
+.ob-intro h2,.ob-campus h2,.ob-results h2,.ob-cta h2 { margin:0 0 21px; color:#0b304b; line-height:1.2; letter-spacing:-.035em; font-size:clamp(1.85rem,2.6vw,2.7rem); }
+.ob-intro-copy p:not(.ob-section-kicker) { color:#506777; margin:0 0 17px; font-size:.99rem; line-height:1.85; }
+.ob-intro-copy strong,.ob-campus strong { color:#0b3f53; }
+.ob-facts { border:1px solid #dce8e9; border-radius:17px; padding:24px 27px 18px; background:#fff; box-shadow:0 18px 40px #0b304b0a; }
+.ob-fact { display:grid; grid-template-columns:45px minmax(0,1fr); gap:13px; padding:12px 0 17px; }
+.ob-fact+.ob-fact { border-top:1px solid #edf1f3; padding-top:21px; }
+.ob-fact-icon { display:grid; place-items:center; border-radius:11px; background:#e7f4f1; color:#06746e; width:42px; height:42px; font-size:1.5rem; font-family:Georgia,serif; }
+.ob-fact strong { font-size:.95rem; color:#0d3248; }
+.ob-fact p { margin:4px 0 0; color:#607388; font-size:.8rem; line-height:1.55; }
+.ob-fact-note { font-size:.72rem; color:#728493; border-top:1px solid #eaf0f2; padding-top:18px; margin:6px 0 0; line-height:1.7; }
+.ob-fact-note a { color:#086e69; text-decoration:underline; }
+
+/* Participação — texto e três fotografias, mesma composição do Desafio Calama,
+   com molduras verde-claro conforme solicitado. */
+.ob-campus { background:#fff; padding:48px 0 28px; margin-top:-14px; }
+.ob-campus-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.06fr); align-items:center; gap:60px; }
+.ob-campus h2 { margin:0 0 25px; font-size:clamp(2rem,2.8vw,2.7rem); }
+.ob-campus-copy>p:not(.ob-section-kicker) { color:#4a6578; font-size:1.055rem; line-height:1.96; margin:0; max-width:700px; }
+.ob-kicker-with-line { display:flex; align-items:center; gap:12px; }
+.ob-kicker-with-line::before { content:""; width:42px; height:4px; border-radius:4px; background:#89dcb6; flex:none; }
+.ob-photo-composition { position:relative; height:470px; isolation:isolate; }
+.ob-photo-composition::before { content:""; position:absolute; z-index:-1; width:74%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle,#e4f7ea 0%,#eff9f4 65%,transparent 73%); left:13%; top:7%; }
+.ob-campus-photo { position:absolute; margin:0; overflow:hidden; border:5px solid var(--ob-palegreen); border-radius:22px; background:#fff; padding:5px; box-shadow:0 15px 34px #174d381e; }
+.ob-campus-photo img { display:block; width:100%; height:100%; object-fit:cover; border-radius:12px; }
+.ob-campus-photo-one { left:1.5%; top:5%; width:57%; height:52%; transform:rotate(-3deg); z-index:1; }
+.ob-campus-photo-two { right:1%; top:15%; width:51%; height:50%; transform:rotate(3deg); z-index:2; }
+.ob-campus-photo-three { left:25%; top:51%; width:57%; height:45%; transform:rotate(-1.7deg); z-index:3; }
+
+/* Gráficos dos resultados recriados em SVG acessível + tabela de valores. */
+.ob-results { padding:35px 0 91px; background:#f0f6f7; }
+.ob-results-head { margin-bottom:29px; }
+.ob-results h2 { margin-bottom:13px; }
+.ob-results-head>p:last-child { max-width:780px; color:#557182; line-height:1.75; font-size:1rem; margin:0; }
+.ob-chart-card { background:#fff; border:1px solid #dce7e9; border-radius:18px; box-shadow:0 19px 43px #0b304b0d; padding:28px 32px 24px; overflow:hidden; }
+.ob-chart-card+.ob-chart-card { margin-top:30px; }
+.ob-chart-head { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:0 0 19px; border-bottom:1px solid #eaf0f2; }
+.ob-chart-head h3 { margin:5px 0 3px; color:#0c324c; line-height:1.25; font-size:clamp(1.28rem,2vw,1.66rem); }
+.ob-chart-head p { margin:0; font-size:.84rem; color:#71838f; }
+.ob-chart-label { font-size:.66rem; font-weight:800; letter-spacing:.14em; color:#0c7772; }
+.ob-chart-period { background:#e9f3f3; border:1px solid #dceceb; border-radius:999px; padding:7px 13px; white-space:nowrap; color:#126d6e; font-size:.76rem; font-weight:800; }
+.ob-chart-scroll { width:100%; overflow-x:auto; overflow-y:hidden; scrollbar-color:#9fc7cc #f5f9f9; outline-offset:-2px; }
+.ob-chart-scroll:focus-visible { outline:3px solid #76c9c1; border-radius:4px; }
+.ob-chart { display:block; width:100%; height:auto; }
+.ob-chart-national { min-width:1100px; }
+.ob-chart-state { min-width:560px; max-width:900px; margin:auto; }
+.ob-svg-tick { font-size:18px; fill:#607889; font-family:'Segoe UI',Arial,sans-serif; }
+.ob-svg-year { font-size:20px; fill:#24485a; font-weight:750; font-family:'Segoe UI',Arial,sans-serif; }
+.ob-svg-edition { font-size:13px; fill:#718899; font-family:'Segoe UI',Arial,sans-serif; }
+.ob-svg-value { font-size:17px; fill:#244252; font-weight:780; font-family:'Segoe UI',Arial,sans-serif; }
+.ob-svg-no-record { font-size:21px; fill:#9fb2bc; font-family:'Segoe UI',Arial,sans-serif; }
+.ob-svg-legendhint { font-size:16px; fill:#788c9b; font-weight:650; font-family:'Segoe UI',Arial,sans-serif; }
+.ob-chart-legend { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:12px 26px; padding:6px 0 15px; }
+.ob-chart-legend span { display:flex; align-items:center; gap:9px; color:#456373; font-size:.81rem; font-weight:700; }
+.ob-chart-legend i { display:inline-block; width:13px; height:13px; background:var(--category-color); border-radius:3px; }
+.ob-chart-source { margin:13px 0 0; color:#718592; font-size:.72rem; line-height:1.6; }
+.ob-data-details { border-top:1px solid #e8eff1; padding-top:15px; }
+.ob-data-details summary { display:flex; justify-content:space-between; align-items:center; cursor:pointer; color:#116c72; font-size:.85rem; font-weight:750; list-style:none; }
+.ob-data-details summary::-webkit-details-marker { display:none; }
+.ob-data-details summary:focus-visible { outline:3px solid #91dfd4; outline-offset:5px; }
+.ob-data-details[open] summary span { transform:rotate(180deg); }
+.ob-data-scroll { overflow-x:auto; margin-top:17px; border:1px solid #dbe7e9; border-radius:10px; }
+.ob-data-table { width:100%; border-collapse:collapse; background:#fff; font-size:.8rem; min-width:490px; }
+.ob-data-table caption { position:absolute; left:-99999px; }
+.ob-data-table th,.ob-data-table td { padding:10px 14px; text-align:center; border-bottom:1px solid #eaf0f2; }
+.ob-data-table thead { background:#eaf3f4; color:#1d4d5d; }
+.ob-data-table tbody th { text-align:left; color:#34596b; font-weight:700; white-space:nowrap; }
+.ob-data-table tbody tr:last-child th,.ob-data-table tbody tr:last-child td { border-bottom:0; }
+
+.ob-cta { padding:64px 0 74px; background:#e9f2f1; }
+.ob-cta-layout { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:50px; align-items:center; }
+.ob-cta h2 { margin-bottom:12px; }
+.ob-cta p:not(.ob-section-kicker) { margin:0; max-width:750px; color:#526b7b; font-size:.93rem; line-height:1.75; }
+@media(max-width:1024px) {
+  .ob-hero-layout { grid-template-columns:minmax(0,1fr) minmax(270px,.7fr); gap:30px; }
+  .ob-hero h1 { font-size:clamp(2.1rem,4.4vw,3.4rem); }
+  .ob-intro-grid { gap:34px; }
+  .ob-campus-layout { gap:18px; }
+  .ob-campus-photo { border-width:4px; }
+  .ob-cta-layout { grid-template-columns:1fr; gap:23px; }
+}
+@media(max-width:760px) {
+  .ob-hero { padding:28px 0 50px; }
+  .ob-hero-layout,.ob-intro-grid,.ob-campus-layout { grid-template-columns:1fr; }
+  .ob-hero-layout { gap:30px; }
+  .ob-breadcrumb { margin-bottom:24px; }
+  .ob-brand-card { max-width:440px; width:100%; margin:auto; }
+  .ob-brand-card img { height:240px; }
+  .ob-intro,.ob-results { padding:50px 0 58px; }
+  .ob-results { padding-top:30px; }
+  .ob-campus { padding:40px 0 24px; margin-top:-10px; }
+  .ob-photo-composition { width:100%; max-width:570px; height:420px; margin:0 auto; }
+  .ob-chart-head { align-items:flex-start; flex-direction:column; gap:10px; }
+  .ob-chart-card { padding:20px 15px 20px; }
+  .ob-chart-national { min-width:1100px; }
+  .ob-chart-state { min-width:560px; }
+  .ob-cta { padding:53px 0; }
+}
+@media(max-width:420px) {
+  .ob-hero h1 { font-size:2.18rem; }
+  .ob-photo-composition { height:295px; }
+  .ob-campus-photo { padding:3px; border-width:3px; border-radius:13px; }
+  .ob-campus-photo img { border-radius:7px; }
+  .ob-btn { width:100%; }
+}
+@media(prefers-reduced-motion:reduce) { .ob-btn { transition:none; } }

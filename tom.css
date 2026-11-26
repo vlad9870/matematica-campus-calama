@@ -1,0 +1,88 @@
+/* TOM — estilos exclusivos desta página, sem alterar style.css do portal */
+:root { --tom-navy: #0b304b; --tom-teal: #087a75; --tom-green: #96d9cb; --tom-muted: #607388; }
+
+.tom-hero { position:relative; isolation:isolate; overflow:hidden; color:#fff; background:linear-gradient(117deg,#0a2b45 0%,#0e4059 57%,#0d5662 100%); padding:48px 0 68px; }
+.tom-hero::before { content:""; position:absolute; width:760px; height:760px; right:-270px; top:-395px; border-radius:50%; border:1px solid #ffffff2b; box-shadow:0 0 0 50px #ffffff0d,0 0 0 110px #ffffff08; pointer-events:none; z-index:-1; }
+.tom-hero-layout { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(320px,.8fr); align-items:center; gap:65px; }
+.tom-breadcrumb { display:flex; flex-wrap:wrap; gap:9px; margin:0 0 32px; color:#b8d8de; font-size:.85rem; }
+.tom-breadcrumb a { color:#e9f8fa; text-decoration:underline; text-underline-offset:4px; }
+.tom-eyebrow, .tom-kicker { color:var(--tom-teal); font-size:.75rem; letter-spacing:.15em; font-weight:800; margin:0 0 13px; }
+.tom-eyebrow { color:#9be1d8; }
+.tom-hero h1 { color:#fff; margin:0 0 20px; font-size:clamp(2.45rem,4.1vw,3.85rem); line-height:1.09; font-weight:760; letter-spacing:-.044em; }
+.tom-hero h1 span { color:#b2eadf; display:block; }
+.tom-lead { max-width:630px; font-size:1.07rem; line-height:1.72; color:#d9ebed; margin:0 0 27px; }
+.tom-hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
+.tom-btn { display:inline-flex; align-items:center; justify-content:center; gap:16px; min-height:49px; padding:12px 22px; border-radius:9px; font-size:.88rem; line-height:1.35; font-weight:800; text-align:center; text-decoration:none; transition:transform .2s ease, box-shadow .2s ease; }
+.tom-btn:hover { transform:translateY(-2px); }
+.tom-btn:focus-visible, .tom-competition-link:focus-visible { outline:3px solid #68d4c6; outline-offset:3px; }
+.tom-btn-primary { background:#fff; color:#084454; box-shadow:0 9px 25px #001c2a33; }
+.tom-btn-outline { color:#fff; border:1px solid #b9d6db8c; background:#ffffff14; }
+.tom-btn-dark { background:#0b304b; color:#fff; box-shadow:0 9px 18px #08293919; }
+.tom-brand-card { background:#f7f4f1; padding:18px 23px 19px; border-radius:17px; box-shadow:0 30px 70px #00192652; color:var(--tom-navy); text-align:center; }
+.tom-brand-caption { margin:0; font-size:.64rem; font-weight:850; letter-spacing:.11em; color:#67798a; }
+.tom-brand-card img { display:block; width:100%; height:auto; max-width:380px; margin:7px auto 8px; object-fit:contain; }
+.tom-brand-foot { border-top:1px solid #dcdfe1; padding-top:14px; color:#49667a; font-size:.71rem; font-weight:700; }
+.tom-dot { display:inline-block; width:7px; height:7px; background:var(--tom-teal); border-radius:50%; margin-right:7px; }
+
+.tom-intro { background:#f8fbfc; padding:68px 0 65px; }
+.tom-intro-grid { display:grid; grid-template-columns:minmax(0,1.28fr) minmax(290px,.82fr); gap:70px; align-items:start; }
+.tom-intro h2, .tom-photo-section h2, .tom-method h2, .tom-competitions h2, .tom-cta h2 { margin:0 0 20px; color:#0b304b; line-height:1.2; letter-spacing:-.035em; font-size:clamp(1.85rem,2.6vw,2.7rem); }
+.tom-intro-copy p:not(.tom-kicker) { color:#506777; font-size:.99rem; line-height:1.85; margin:0 0 17px; }
+.tom-intro strong, .tom-photo-copy strong { color:#0b3f53; }
+.tom-facts { border:1px solid #dce8e9; background:#fff; border-radius:17px; padding:24px 27px 18px; box-shadow:0 18px 40px #0b304b0a; }
+.tom-fact { display:grid; grid-template-columns:45px minmax(0,1fr); gap:13px; padding:11px 0 18px; }
+.tom-fact+.tom-fact { border-top:1px solid #edf1f3; padding-top:20px; }
+.tom-fact-icon { display:grid; place-items:center; border-radius:11px; background:#e7f4f1; color:#06746e; width:42px; height:42px; font-size:1.5rem; font-family:Georgia,serif; }
+.tom-fact strong { color:#0d3248; font-size:.95rem; }
+.tom-fact p { margin:4px 0 0; color:#607388; font-size:.8rem; line-height:1.55; }
+
+.tom-photo-section { background:#fff; padding:58px 0 52px; }
+.tom-photo-layout { display:grid; grid-template-columns:minmax(0,1.07fr) minmax(330px,.84fr); align-items:center; gap:clamp(30px,6vw,86px); }
+.tom-photo-copy p:not(.tom-kicker) { margin:0 0 19px; font-size:1.02rem; color:#4a6578; line-height:1.85; }
+.tom-kicker-line { display:flex; align-items:center; gap:12px; }
+.tom-kicker-line::before { content:""; display:block; width:42px; height:4px; background:#8fd6c7; border-radius:4px; flex:none; }
+.tom-photo { width:min(100%,410px); margin:0 auto; padding:12px 12px 0; border-radius:22px; border:1px solid #dce9e9; background:#f7f9fa; box-shadow:0 20px 48px #0b304b15; overflow:hidden; }
+.tom-photo img { display:block; width:100%; height:370px; object-fit:cover; object-position:50% 42%; border-radius:14px; }
+.tom-photo figcaption { padding:14px 8px 16px; font-size:.78rem; line-height:1.5; color:#587082; text-align:center; }
+
+.tom-method { background:#f0f6f7; padding:68px 0 76px; }
+.tom-method-header { max-width:770px; margin-bottom:28px; }
+.tom-method-header p:last-child, .tom-competitions-head p:last-child { margin:0; color:#546f80; line-height:1.75; font-size:.98rem; }
+.tom-method-header h2, .tom-competitions-head h2 { margin-bottom:12px; }
+.tom-method-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.tom-method-card { background:#fff; border:1px solid #dbe7ea; border-radius:17px; padding:25px 26px; box-shadow:0 17px 35px #0b304b0b; }
+.tom-method-number { display:inline-flex; align-items:center; color:#0f7c76; background:#eaf6f3; padding:6px 12px; font-weight:800; font-size:.77rem; border-radius:999px; }
+.tom-method-card h3 { margin:17px 0 11px; font-size:1.12rem; line-height:1.35; color:#0c3049; }
+.tom-method-card p { margin:0; font-size:.88rem; line-height:1.7; color:#587181; }
+.tom-method-card strong { color:#174d60; }
+
+.tom-competitions { background:#fff; padding:74px 0 82px; }
+.tom-competitions-head { max-width:760px; margin-bottom:28px; }
+.tom-competition-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.tom-competition-link { display:grid; grid-template-columns:35px minmax(0,1fr) 26px; gap:12px; align-items:center; min-height:78px; border:1px solid #dbe7ea; background:#f8fbfc; border-radius:13px; padding:17px 20px; text-decoration:none; color:#0e3148; transition:transform .15s ease, background .15s ease; }
+.tom-competition-link:hover { background:#ebf6f4; transform:translateY(-2px); }
+.tom-competition-link span:first-child { display:grid; place-items:center; border-radius:9px; height:34px; color:#157a75; background:#e3f3f0; font-size:.75rem; font-weight:800; }
+.tom-competition-link strong { font-size:.89rem; line-height:1.45; }
+.tom-competition-link span:last-child { font-size:1.2rem; color:#1b8680; }
+.tom-competition-featured { grid-column:span 2; border-color:#b7dcd8; background:#f0faf8; }
+
+.tom-cta { padding:63px 0 70px; background:#e9f2f1; }
+.tom-cta-layout { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:45px; align-items:center; }
+.tom-cta h2 { margin-bottom:12px; }
+.tom-cta p:not(.tom-kicker) { margin:0; max-width:780px; font-size:.94rem; line-height:1.75; color:#526b7b; }
+.tom-cta-action { display:flex; align-items:center; justify-content:center; }
+
+@media (max-width:1050px) { .tom-hero-layout { gap:34px; } .tom-intro-grid { gap:36px; } .tom-photo-layout { gap:32px; } }
+@media (max-width:760px) {
+  .tom-hero { padding:28px 0 52px; } .tom-hero-layout, .tom-intro-grid, .tom-photo-layout { grid-template-columns:1fr; }
+  .tom-hero-layout { gap:32px; } .tom-breadcrumb { margin-bottom:25px; }
+  .tom-brand-card { width:100%; max-width:460px; margin:auto; }
+  .tom-intro { padding:52px 0 44px; } .tom-photo-section { padding:48px 0 44px; }
+  .tom-photo { width:100%; max-width:460px; } .tom-method { padding:52px 0 60px; }
+  .tom-method-grid, .tom-competition-grid { grid-template-columns:1fr; }
+  .tom-competition-featured { grid-column:auto; } .tom-competitions { padding:52px 0 60px; }
+  .tom-cta { padding:50px 0 57px; } .tom-cta-layout { grid-template-columns:1fr; gap:24px; }
+  .tom-cta-action { justify-content:flex-start; }
+}
+@media (max-width:390px) { .tom-hero h1 { font-size:2.2rem; } .tom-hero-actions { flex-direction:column; } .tom-btn { width:100%; } .tom-photo img { height:300px; } }
+@media (prefers-reduced-motion:reduce) { .tom-btn, .tom-competition-link { transition:none; } }

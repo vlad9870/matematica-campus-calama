@@ -609,3 +609,91 @@ body {font-size:1rem; line-height:1.65;}
   .news-card-body {padding:19px;}
   .spotlights-more {margin-top:20px;}
 }
+
+/* ==============================================================
+   MATEMÁTICA CAMPUS CALAMA — PADRONIZAÇÃO DO TOPO DE NOTÍCIAS
+   Mesmo fundo, tipografia e alinhamento da página "Premiados".
+   Este bloco modifica APENAS a seção .news-archive-hero.
+   Cole ao FINAL de style.css, sem substituir o conteúdo antigo.
+   ============================================================== */
+
+.news-archive-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 444px;
+  padding: 48px 0 72px;
+  background: linear-gradient(117deg, #0a2b45 0%, #0e4059 57%, #0d5662 100%);
+  color: #fff;
+}
+
+.news-archive-hero::before {
+  content: "";
+  position: absolute;
+  width: 760px;
+  height: 760px;
+  right: -270px;
+  top: -395px;
+  border-radius: 50%;
+  border: 1px solid #ffffff2b;
+  box-shadow: 0 0 0 50px #ffffff0d, 0 0 0 110px #ffffff08;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Utiliza a mesma largura do container institucional. */
+.news-archive-hero .story-container {
+  max-width: none;
+}
+
+.news-archive-hero .breadcrumbs {
+  margin: 0 0 36px;
+  color: #c1e6ec;
+  font-size: .85rem;
+}
+
+.news-archive-hero .breadcrumbs a {
+  color: #e5f5f5;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.news-archive-hero .eyebrow {
+  margin: 0 0 12px;
+  color: #82d8d1;
+  font-weight: 800;
+  font-size: .72rem;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+.news-archive-hero h1 {
+  max-width: none;
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: clamp(2.45rem, 4.25vw, 4.15rem);
+  line-height: 1.09;
+  letter-spacing: -.045em;
+}
+
+.news-archive-hero .story-lead {
+  max-width: 800px;
+  margin: 0;
+  color: #daedf2;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 620px) {
+  .news-archive-hero {
+    min-height: 0;
+    padding: 28px 0 52px;
+  }
+  .news-archive-hero h1 {
+    font-size: 2.45rem;
+  }
+  .news-archive-hero::before {
+    right: -460px;
+    top: -460px;
+  }
+}

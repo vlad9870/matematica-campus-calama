@@ -1,0 +1,200 @@
+/* PREMIADOS · Página interna 2026
+   Este CSS só utiliza classes .award-* e não modifica o restante do site. */
+.award-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(117deg, #0a2b45 0%, #0e4059 57%, #0d5662 100%);
+  color: #fff;
+  padding: 48px 0 72px;
+}
+.award-hero::before {
+  content: "";
+  position: absolute;
+  width: 760px;
+  height: 760px;
+  right: -270px;
+  top: -395px;
+  border-radius: 50%;
+  border: 1px solid #ffffff2b;
+  box-shadow: 0 0 0 50px #ffffff0d, 0 0 0 110px #ffffff08;
+  pointer-events: none;
+  z-index: -1;
+}
+.award-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.18fr) minmax(320px,.8fr);
+  gap: 65px;
+  align-items: center;
+}
+.award-breadcrumb {margin:0 0 36px;color:#c1e6ec;font-size:.85rem;}
+.award-breadcrumb a {color:#e5f5f5;text-decoration:underline;text-underline-offset:4px;}
+.award-breadcrumb span {padding:0 8px;color:#98c4d1;}
+.award-eyebrow,.award-section-kicker {
+  margin:0 0 12px;color:#82d8d1;font-weight:800;font-size:.72rem;
+  letter-spacing:.17em;text-transform:uppercase;
+}
+.award-hero h1 {font-size:clamp(2.45rem,4.25vw,4.15rem);letter-spacing:-.045em;line-height:1.09;margin:0 0 20px;color:white;}
+.award-lead {color:#daedf2;font-size:1.08rem;line-height:1.75;max-width:600px;margin:0;}
+.award-hero-actions {display:flex;flex-wrap:wrap;gap:12px;margin-top:27px;}
+.award-btn {padding:13px 20px;border-radius:10px;font-size:.91rem;font-weight:700;display:inline-flex;gap:10px;align-items:center;transition:transform .2s ease,background .2s ease;}
+.award-btn:hover{transform:translateY(-2px);}
+.award-btn-primary{background:#fff;color:#0b3855;box-shadow:0 7px 24px rgba(0,0,0,.14);}
+.award-btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid #6c9faf;}
+
+/* Caixa de premiação em azul mais claro do que o fundo externo. */
+.award-hero-card {
+  border-radius:20px;
+  padding:24px 27px;
+  box-shadow:0 24px 55px rgba(1,26,41,.21);
+}
+.award-hero-card-highlight{
+  background:linear-gradient(145deg,#eaf7fc 0%,#d8eff8 54%,#b9deef 100%);
+  border:1px solid rgba(218,245,252,.9);
+  color:#143e59;
+}
+.award-badge {display:inline-flex;border-radius:99px;padding:6px 13px;font-size:.7rem;font-weight:800;letter-spacing:.13em;}
+.award-badge-gold{color:#12667c;background:rgba(255,255,255,.75);border:1px solid #bddfe9;}
+.award-hero-card h2{color:#0a304d;font-size:clamp(1.42rem,1.95vw,1.7rem);line-height:1.23;letter-spacing:-.025em;margin:14px 0 10px;}
+.award-hero-card p{color:#294e66;font-size:.91rem;line-height:1.55;margin:0 0 12px;}
+.award-hero-card ul{list-style:none;padding:12px 0 0;margin:0;border-top:1px solid rgba(39,97,122,.22);}
+.award-hero-card li{color:#2c536b;padding:5px 0;font-size:.87rem;line-height:1.42;}
+.award-hero-card li::before{content:'•';padding-right:11px;color:#12899a;font-weight:bold;}
+.award-hero-card strong{color:#0b3551;}
+
+/* Galeria: uma foto principal, navegação, e 20 miniaturas. */
+.award-gallery-section {padding:clamp(58px,7vw,90px) 0 clamp(72px,8vw,110px);background:linear-gradient(180deg,#f8fbfc 0%,#eef5f7 100%);}
+.award-gallery-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px;}
+.award-gallery-head h2{color:#0b304b;line-height:1.13;font-size:clamp(2rem,3.5vw,3rem);letter-spacing:-.035em;margin:0 0 12px;}
+.award-gallery-head p:not(.award-section-kicker){color:#526c7e;font-size:1.02rem;line-height:1.7;margin:0;max-width:700px;}
+.award-section-kicker{color:#0c8482;}
+.award-gallery-count{font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#217180;white-space:nowrap;border:1px solid #c9e3e8;border-radius:99px;background:#e8f5f7;padding:10px 16px;}
+.award-slider{background:white;border:1px solid #d7e5e9;border-radius:22px;box-shadow:0 20px 60px rgba(11,48,75,.09);overflow:hidden;outline-offset:5px;}
+.award-slider-stage {height:clamp(350px,50vw,620px);background:linear-gradient(145deg,#102b41,#0a1c2c);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.award-slider-stage::before {content:'';position:absolute;inset:0;background:radial-gradient(circle at 40% 30%,rgba(79,157,179,.18),transparent 65%);pointer-events:none;}
+.award-slider-image-wrap{height:100%;width:100%;display:flex;align-items:center;justify-content:center;padding:15px 76px 20px;}
+#award-current-image{display:block;width:100%;height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 14px 35px rgba(0,0,0,.23));}
+.award-slide-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.96);color:#09344c;width:48px;height:48px;border-radius:50%;font-size:1.4rem;line-height:1;display:grid;place-items:center;box-shadow:0 10px 35px rgba(0,0,0,.2);transition:background .2s,transform .2s;}
+.award-slide-arrow:hover{background:#cce9ee;transform:translateY(-50%) scale(1.06);}
+.award-slide-arrow-prev{left:23px;}
+.award-slide-arrow-next{right:23px;}
+.award-stage-label {position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(6,25,39,.64),transparent);color:#d1e8eb;text-align:center;font-size:.67rem;font-weight:800;letter-spacing:.2em;padding:37px 12px 15px;pointer-events:none;}
+.award-slider-toolbar {display:flex;justify-content:space-between;align-items:center;gap:20px;padding:21px 26px;border-bottom:1px solid #e3ecef;}
+.award-slider-info{display:flex;gap:18px;align-items:center;min-width:0;}
+.award-slide-count{display:flex;align-items:baseline;gap:4px;font-weight:650;color:#738a99;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.award-slide-count strong{color:#0a425d;font-size:1.55rem;}
+.award-slide-count-separator{font-weight:400;color:#a9bbc4;}
+.award-slider-info p{margin:0;color:#526c7e;font-size:.93rem;line-height:1.5;}
+.award-slider-actions{display:flex;gap:8px;flex:0 0 auto;}
+.award-slider-btn{border-radius:9px;border:1px solid #cbdfe5;background:#f5fafb;color:#17536c;padding:10px 15px;font-size:.85rem;font-weight:700;display:inline-flex;align-items:center;gap:9px;}
+.award-slider-btn:hover{background:#e0f0f3;}
+.award-slider-btn-zoom{background:#0c536a;color:#fff;border-color:#0c536a;}
+.award-slider-btn-zoom:hover{background:#0b425a;color:white;}
+.award-thumbs-area{padding:21px 23px 25px;}
+.award-thumbs-label{font-size:.66rem;color:#547487;font-weight:800;letter-spacing:.17em;margin:0 0 13px;}
+.award-thumbs {display:flex;gap:11px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#8eb5bf #e9f1f3;scroll-behavior:smooth;padding:3px 3px 12px;scroll-snap-type:x proximity;}
+.award-thumb{padding:0;border:3px solid transparent;border-radius:11px;min-width:132px;width:132px;height:88px;overflow:hidden;display:block;scroll-snap-align:center;background:#e4eef1;opacity:.76;transition:opacity .2s,transform .2s,border-color .2s;}
+.award-thumb:hover{opacity:1;transform:translateY(-2px);}
+.award-thumb[aria-current='true']{border-color:#128a98;opacity:1;box-shadow:0 4px 13px #12687932;}
+.award-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+
+/* Visualizador ampliado: preserva o enquadramento da fotografia. */
+.award-lightbox{width:min(1160px,calc(100% - 40px));max-width:none;max-height:96vh;margin:auto;border:1px solid #466577;border-radius:18px;background:#091e2b;color:white;padding:0;box-shadow:0 32px 90px rgba(0,0,0,.47);overflow:hidden;}
+.award-lightbox::backdrop{background:rgba(0,12,20,.89);}
+.award-lightbox-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-height:360px;padding:56px 20px 16px;}
+.award-lightbox-close{position:absolute;right:16px;top:14px;border:1px solid #77909e;color:white;background:#164558;padding:7px 14px;border-radius:8px;font-weight:700;}
+#award-lightbox-image{max-height:calc(90vh - 160px);height:auto;width:auto;max-width:100%;object-fit:contain;}
+.award-lightbox-bottom{width:100%;display:flex;justify-content:center;gap:25px;align-items:center;margin-top:14px;}
+.award-lightbox-bottom button{border:1px solid #49697a;border-radius:7px;background:#17394c;color:white;padding:9px 14px;}
+#award-lightbox-count{font-size:.84rem;color:#dfecf1;min-width:60px;text-align:center;font-variant-numeric:tabular-nums;}
+
+@media (max-width:900px){
+  .award-hero-layout{grid-template-columns:1fr;gap:32px;}
+  .award-hero-card{max-width:630px;}
+  .award-gallery-head{align-items:start;flex-direction:column;gap:18px;}
+}
+@media (max-width:620px){
+  .award-hero{padding:28px 0 52px;}
+  .award-hero h1{font-size:2.45rem;}
+  .award-hero-card{padding:22px;}
+  .award-gallery-section{padding:54px 0 75px;}
+  .award-slider{border-radius:15px;}
+  .award-slider-stage{height:370px;}
+  .award-slider-image-wrap{padding:12px 44px 22px;}
+  .award-slide-arrow{width:35px;height:35px;font-size:1.03rem;}
+  .award-slide-arrow-prev{left:7px;}.award-slide-arrow-next{right:7px;}
+  .award-stage-label{font-size:.56rem;letter-spacing:.12em;}
+  .award-slider-toolbar{align-items:start;flex-direction:column;padding:18px;gap:13px;}
+  .award-slider-actions{align-self:stretch;justify-content:space-between;}
+  .award-thumbs-area{padding:14px 13px 20px;}
+  .award-thumb{min-width:104px;width:104px;height:73px;}
+  .award-lightbox{width:calc(100% - 12px);}
+  .award-lightbox-inner{padding:55px 9px 14px;}
+  .award-lightbox-bottom{gap:10px;}
+  .award-lightbox-bottom button{padding:9px;}
+}
+@media (prefers-reduced-motion:reduce){
+  .award-slide-arrow,.award-thumb,.award-btn{transition:none;}
+  .award-thumbs{scroll-behavior:auto;}
+}
+
+
+/* Página Premiados 2026: topo sem o antigo cartão de evento. */
+.award-hero { padding-bottom: clamp(58px, 6vw, 76px); }
+.award-hero-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.award-hero-copy { max-width: 850px; }
+.award-lead { max-width: 800px; }
+
+/* Lista de premiados agrupada por competição, mantida fora do carrossel. */
+.aw-winners { background: #f7fafb; padding: clamp(62px, 7vw, 96px) 0 clamp(70px, 8vw, 110px); }
+.aw-winners-head { max-width: 820px; }
+.aw-winners-head h2 { font-size: clamp(2.05rem, 3.5vw, 3.1rem); line-height: 1.15; letter-spacing: -.035em; color: #0b304b; margin: 0 0 14px; }
+.aw-winners-head > p:last-child { color: #516a79; font-size: 1.04rem; line-height: 1.75; margin: 0; }
+.aw-winners-nav { display: flex; flex-wrap: wrap; gap: 9px; margin: 26px 0 30px; }
+.aw-winners-nav a { display: inline-flex; align-items: center; padding: 9px 15px; border-radius: 999px; background: #e7f3f4; border: 1px solid #c6e3e6; color: #0e5966; font-weight: 700; font-size: .85rem; }
+.aw-winners-nav a:hover,.aw-winners-nav a:focus-visible { background: #cfecee; }
+.aw-competition-list { display: grid; gap: 24px; }
+.aw-competition { background: white; border: 1px solid #dce7ed; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 33px rgba(9,47,69,.055); scroll-margin-top: 22px; }
+.aw-competition-header { display:flex; align-items: center; gap: 17px; padding: 21px 25px; background: linear-gradient(110deg, #e7f4f5, #f6fafb); border-bottom: 1px solid #dae9ee; }
+.aw-competition-header h3 { color: #0c344e; font-size: clamp(1.15rem, 2.2vw, 1.45rem); font-weight: 750; line-height: 1.32; letter-spacing: -.018em; margin: 0; }
+.aw-competition-number { display: grid; place-items: center; flex: 0 0 40px; width: 40px; height: 40px; border-radius: 11px; background: #0f5368; color: white; font-size: .82rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.aw-competition-body { padding: 5px 24px 23px; }
+.aw-subgroup + .aw-subgroup { border-top: 1px solid #e2ebef; margin-top: 17px; padding-top: 17px; }
+.aw-group-label { color: #17706e; font-size: .86rem; font-weight: 800; letter-spacing: .055em; text-transform: uppercase; margin: 18px 0 5px; }
+.aw-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 8px; }
+.aw-table { width: 100%; border-collapse: collapse; font-size: .93rem; color: #294b60; }
+.aw-table thead th { color: #617d8e; text-align: left; font-size: .72rem; letter-spacing: .075em; text-transform: uppercase; font-weight: 800; padding: 13px 12px 9px; border-bottom: 2px solid #dce8ed; }
+.aw-table tbody th,.aw-table tbody td { padding: 12px; border-bottom: 1px solid #e7eef1; vertical-align: middle; text-align: left; }
+.aw-table tbody tr:nth-child(even) { background: #f7fafb; }
+.aw-table tbody tr:last-child th,.aw-table tbody tr:last-child td { border-bottom: none; }
+.aw-table .aw-name { font-weight: 650; color: #173b52; width: 57%; overflow-wrap: anywhere; }
+.aw-table .aw-course { color: #536e7f; width: 20%; }
+.aw-table td:last-child { white-space: nowrap; }
+.aw-result { display: inline-block; padding: 5px 11px; border-radius: 20px; font-weight: 750; font-size: .79rem; line-height: 1.4; white-space: nowrap; }
+.aw-result--ouro { background: #f8edc5; color: #7d5706; border: 1px solid #e4ca75; }
+.aw-result--prata { background: #e8edf1; color: #506575; border: 1px solid #cbd5dc; }
+.aw-result--bronze { background: #f6e5da; color: #92552e; border: 1px solid #e6c7b2; }
+.aw-result--mencao { background: #e6f3f2; color: #15645f; border: 1px solid #bddedb; }
+.aw-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+@media (max-width: 680px) {
+  .aw-winners { padding: 52px 0 66px; }
+  .aw-competition-header { padding: 17px 15px; gap: 12px; }
+  .aw-competition-number { flex-basis: 34px; width: 34px; height: 34px; font-size: .75rem; }
+  .aw-competition-body { padding: 4px 10px 14px; }
+  .aw-group-label { padding-inline: 4px; }
+  .aw-table { font-size: .83rem; }
+  .aw-table thead th { font-size: .66rem; padding: 9px 7px; }
+  .aw-table tbody th,.aw-table tbody td { padding: 11px 7px; }
+  .aw-table .aw-name { width: auto; }
+  .aw-result { font-size: .71rem; padding: 4px 8px; }
+}
+
+/* Ajuste pontual: galeria de fotos seguida da lista de premiados. */
+.award-gallery-section { padding-bottom: 22px; }
+.aw-winners { padding-top: 26px; }
+
+@media (max-width: 680px) {
+  .award-gallery-section { padding-bottom: 18px; }
+  .aw-winners { padding-top: 20px; }
+}

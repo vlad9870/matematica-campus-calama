@@ -1,0 +1,149 @@
+/* Página interna do Desafio Calama — estilos isolados. Base visual: página Canguru. */
+.dc-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(117deg,#0a2b45 0%,#0e4059 57%,#0d5662 100%);color:#fff;padding:48px 0 72px}
+.dc-hero:before{content:"";position:absolute;width:760px;height:760px;right:-270px;top:-395px;border-radius:50%;border:1px solid #ffffff2b;box-shadow:0 0 0 50px #ffffff0d,0 0 0 110px #ffffff08;z-index:-1;pointer-events:none}
+.dc-hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(320px,.8fr);gap:65px;align-items:center}
+.dc-breadcrumb{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 36px;color:#b8d8de;font-size:.85rem}.dc-breadcrumb a{color:#e9f8fa;text-decoration:underline;text-underline-offset:4px}
+.dc-eyebrow{color:#087a75;font-size:.75rem;letter-spacing:.15em;font-weight:800;margin:0 0 13px;text-transform:uppercase}.dc-light{color:#9be1d8}
+.dc-hero h1{color:#fff;margin:0 0 20px;font-size:clamp(2.45rem,4.25vw,4.15rem);line-height:1.09;letter-spacing:-.045em;font-weight:760}.dc-hero h1 span{color:#b2eadf}
+.dc-hero-lead{max-width:600px;font-size:1.08rem;line-height:1.75;color:#d9ebed;margin:0 0 27px}.dc-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.dc-btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;border-radius:9px;min-height:49px;padding:12px 22px;font-size:.87rem;line-height:1.32;font-weight:800;text-align:center;transition:transform .2s ease,box-shadow .2s ease}.dc-btn:hover{transform:translateY(-2px)}
+.dc-btn-primary{background:#fff;color:#084454;box-shadow:0 9px 25px #001c2a33}.dc-btn-ghost{border:1px solid #b9d6db8c;color:#fff;background:#ffffff14}.dc-btn-dark{background:#0b304b;color:#fff;box-shadow:0 9px 18px #08293919}
+.dc-brand-card{background:#fff;padding:22px 24px 17px;border-radius:17px;box-shadow:0 30px 70px #00192652;color:#0b304b;min-height:305px;display:flex;flex-direction:column;justify-content:center}.dc-brand-header{text-align:center;letter-spacing:.12em;color:#637b8a;font-size:.6rem;font-weight:850}
+.dc-brand-card img{display:block;width:100%;height:auto;aspect-ratio:2048 / 682;object-fit:contain;border-radius:9px;margin:16px auto 20px;background:#102d47}.dc-brand-footer{padding-top:14px;border-top:1px solid #e8eef0;text-align:center;color:#49667a;font-size:.72rem;font-weight:700}.dc-brand-footer i{display:inline-block;width:7px;height:7px;background:#087a75;border-radius:50%;margin-right:7px}
+.dc-about{background:#f8fbfc;padding:90px 0 40px}.dc-about-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(290px,.82fr);align-items:start;gap:72px}.dc-about h2,.dc-follow h2{color:#0b304b;line-height:1.2;letter-spacing:-.035em;font-size:clamp(1.85rem,2.6vw,2.7rem);margin:0 0 22px}.dc-about-copy p:not(.dc-eyebrow){color:#506777;margin:0 0 17px;font-size:.99rem;line-height:1.88}
+.dc-info-card{background:#fff;border-radius:17px;padding:24px 27px 19px;border:1px solid #dce8e9;box-shadow:0 18px 40px #0b304b0a}.dc-info-title{font-size:.71rem;font-weight:850;letter-spacing:.15em;color:#087a75;margin:0 0 14px}.dc-info-row{display:grid;grid-template-columns:46px minmax(0,1fr);gap:13px;align-items:start;padding:12px 0 17px}.dc-info-row + .dc-info-row{border-top:1px solid #edf1f3;padding-top:19px}.dc-info-symbol{height:42px;width:42px;border-radius:11px;display:grid;place-items:center;background:#e7f4f1;color:#06746e;font-size:1.13rem;font-weight:800;font-family:Georgia,serif}.dc-info-row strong{font-size:.95rem;color:#0d3248}.dc-info-row p{margin:4px 0 0;color:#607388;font-size:.80rem;line-height:1.58}
+/* Participação anual — seção editorial clara, com três fotos originais e molduras azul-claras. */
+.dc-participacao {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 36px 0 76px;
+}
+.dc-participacao-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1fr);
+  gap: clamp(34px, 5vw, 78px);
+  align-items: center;
+}
+.dc-participacao-texto { max-width: 580px; }
+.dc-participacao-eyebrow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #075a78;
+  font-size: .78rem;
+  letter-spacing: .15em;
+  margin-bottom: 20px;
+}
+.dc-participacao-eyebrow::before {
+  content: "";
+  width: 36px;
+  height: 4px;
+  border-radius: 10px;
+  flex: 0 0 auto;
+  background: #4bb8d4;
+}
+.dc-participacao h2 {
+  color: #0b304b;
+  font-size: clamp(2rem, 3.15vw, 3rem);
+  line-height: 1.18;
+  letter-spacing: -.045em;
+  font-weight: 760;
+  margin: 0 0 25px;
+}
+.dc-participacao-texto > p:not(.dc-eyebrow) {
+  font-size: clamp(.99rem, 1.12vw, 1.1rem);
+  line-height: 1.94;
+  color: #385970;
+  margin: 0;
+}
+.dc-participacao-texto strong { color: #0b3a57; }
+.dc-participacao-fotos {
+  width: 100%;
+  height: 475px;
+  position: relative;
+  isolation: isolate;
+}
+.dc-participacao-fotos::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 82%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  right: 4%;
+  top: 9%;
+  background: radial-gradient(circle at 45% 55%, #eaf9fc 0, #f6fcfe 68%, transparent 69%);
+}
+.dc-participacao-foto {
+  margin: 0;
+  position: absolute;
+  padding: 5px;
+  background: #fff;
+  border: 5px solid #8cd2eb;
+  border-radius: 23px;
+  box-shadow: 0 13px 30px rgba(13, 61, 86, .12);
+  overflow: hidden;
+  transition: transform .25s ease;
+}
+.dc-participacao-foto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 13px;
+  object-fit: cover;
+}
+.dc-participacao-foto-um {
+  left: 3%;
+  top: 5%;
+  width: 53%;
+  height: 54%;
+  transform: rotate(-4deg);
+  z-index: 1;
+}
+.dc-participacao-foto-um img { object-position: center 54%; }
+.dc-participacao-foto-dois {
+  right: 0;
+  top: 12%;
+  width: 51%;
+  height: 50%;
+  border-color: #a5e2f2;
+  transform: rotate(4deg);
+  z-index: 2;
+}
+.dc-participacao-foto-dois img { object-position: center 43%; }
+.dc-participacao-foto-tres {
+  left: 27%;
+  bottom: 3%;
+  width: 56%;
+  height: 53%;
+  border-color: #76c5e5;
+  transform: rotate(-2deg);
+  z-index: 3;
+}
+.dc-participacao-foto-tres img { object-position: center 38%; }
+@media(max-width: 980px) {
+  .dc-participacao-layout { gap: 26px; }
+  .dc-participacao-fotos { height: 400px; }
+  .dc-participacao-foto { border-width: 4px; padding: 3px; border-radius: 18px; }
+  .dc-participacao-foto img { border-radius: 10px; }
+}
+@media(max-width: 750px) {
+  .dc-participacao { padding: 30px 0 54px; }
+  .dc-participacao-layout { grid-template-columns: 1fr; gap: 15px; }
+  .dc-participacao-texto { max-width: 720px; }
+  .dc-participacao-fotos { height: min(84vw, 440px); max-width: 580px; margin: 0 auto; }
+}
+@media(max-width: 440px) {
+  .dc-participacao h2 { font-size: 2.0rem; }
+  .dc-participacao-fotos { height: 75vw; min-height: 276px; }
+  .dc-participacao-foto { border-width: 3px; padding: 2px; border-radius: 14px; }
+  .dc-participacao-foto img { border-radius: 9px; }
+}
+@media(prefers-reduced-motion:reduce){.dc-participacao-foto{transition:none}}
+.dc-follow{padding:69px 0 76px;background:#e9f2f1}.dc-follow-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:48px}.dc-follow h2{margin-bottom:14px}.dc-follow p:not(.dc-eyebrow){margin:0;max-width:780px;color:#526b7b;font-size:.92rem;line-height:1.76}
+@media(max-width:980px){.dc-hero-grid{grid-template-columns:minmax(0,1fr) minmax(270px,.75fr);gap:30px}.dc-about-grid{gap:35px}.dc-follow-grid{grid-template-columns:1fr;gap:24px}}
+@media(max-width:750px){.dc-hero{padding:28px 0 52px}.dc-hero-grid,.dc-about-grid{grid-template-columns:1fr}.dc-hero-grid{gap:35px}.dc-breadcrumb{margin-bottom:27px}.dc-brand-card{max-width:460px;width:100%;margin:auto}.dc-about{padding:60px 0 35px}.dc-follow{padding:55px 0}}
+@media(max-width:430px){.dc-hero h1{font-size:2.3rem}.dc-btn{width:100%}.dc-actions{align-items:stretch;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.dc-btn{transition:none}}
