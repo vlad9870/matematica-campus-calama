@@ -1,435 +1,855 @@
 <!DOCTYPE html>
 
 <html lang="pt-BR">
+
 <head>
+
 <meta charset="utf-8"/>
+
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
+
 <meta content="#0a2941" name="theme-color"/>
+
 <meta content="Projetos, competições e notícias da Matemática no IFRO Campus Porto Velho Calama. Conheça o TOM, as olimpíadas e o Desafio Calama." name="description"/>
+
 <title>Matemática Campus Calama | IFRO</title>
-<link href="style.css?v=10" rel="stylesheet"/>
-<link as="image" href="imagens/logo-matematica-calama.webp" rel="preload"/></head>
+
+<link href="style.css?v=12" rel="stylesheet"/>
+
+<link as="image" href="imagens/logo-matematica-calama.webp" rel="preload"/>
+</head>
+
 <body>
+
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
 <!-- Cabeçalho sem a antiga barra superior -->
+
 <header class="site-header" id="inicio">
+
 <div class="container header-body">
+
 <a aria-label="Matemática Campus Calama — início" class="brand" href="index.html">
+
 <img alt="Matemática Campus Calama" height="458" src="imagens/logo-matematica-calama.webp" width="1600"/>
+
 </a>
 
 <button aria-controls="main-navigation" aria-expanded="false" aria-label="Abrir menu" class="mobile-toggle" type="button">
+
 <span></span><span></span><span></span>
+
 </button>
+
 </div>
+
 <nav aria-label="Navegação principal" class="site-nav" id="main-navigation">
+
 <div class="container">
+
 <ul class="nav-list">
+
 <li class="nav-item"><a aria-current="page" class="nav-link active" href="index.html">Home</a></li>
+
 <li class="nav-item has-dropdown">
+
 <button aria-controls="menu-projetos" aria-expanded="false" class="nav-link nav-button" data-menu-toggle="" type="button">Projetos <span aria-hidden="true" class="chevron"></span></button>
+
 <div class="dropdown-panel" id="menu-projetos">
+
 <div class="menu-group"><strong>Pesquisa</strong><a data-pending-page="Pesquisa em Matemática" href="pesquisa.html">Em breve</a></div>
+
 <div class="menu-group"><strong>Ensino</strong><a href="tom.html">Treinamento Olímpico em Matemática (TOM)</a><a href="enemat.html">Enemat — Matemática para o Enem</a></div>
+
 <div class="menu-group"><strong>Extensão</strong><a href="mostra-matematica.html">Mostra de Matemática (Dia Nacional da Matemática)</a></div>
+
 </div>
+
 </li>
+
 <li class="nav-item has-dropdown">
+
 <button aria-controls="menu-competicoes" aria-expanded="false" class="nav-link nav-button" data-menu-toggle="" type="button">Competições <span aria-hidden="true" class="chevron"></span></button>
+
 <div class="dropdown-panel competition-dropdown" id="menu-competicoes">
+
 <a href="canguru.html">Concurso Canguru de Matemática Brasil</a>
+
 <a href="omif.html">Olimpíada de Matemática das Instituições Federais (OMIF)</a>
+
 <a data-pending-page="Competição Jacob Palis Júnior" href="jacob-palis-junior.html">Competição Jacob Palis Júnior</a>
+
 <a data-pending-page="Olimpíada Mandacaru de Matemática" href="olimpiada-mandacaru.html">Olimpíada Mandacaru de Matemática</a>
+
 <a href="obmep.html">Olimpíada Brasileira de Matemática das Escolas Públicas (OBMEP)</a>
+
 <a href="matematica-sem-fronteiras.html">Matemática Sem Fronteiras</a>
+
 <a data-alt-url="https://desafiomatematicacalama.netlify.app/" href="desafio-calama.html">Desafio de Matemática Calama</a>
+
 </div>
+
 </li>
+
 <li class="nav-item"><a class="nav-link" href="noticias.html">Notícias</a></li>
+
 <li class="nav-item"><a class="nav-link" href="premiados.html">Premiados</a></li>
+
 </ul>
+
 </div>
+
 </nav>
+
 </header>
+
 <main id="conteudo">
+
 <!-- Banner institucional: cicloide vetorial animada; texto e fundo estáticos. -->
+
 <section class="banner-matematica" aria-labelledby="hero-title">
+
   <div class="banner-conteudo">
+
     <span class="detalhe-superior" aria-hidden="true"></span>
+
     <h1 class="banner-texto" id="hero-title">Um espaço para acompanhar <span class="destaque">projetos, competições e conquistas matemáticas</span> no Campus Porto Velho Calama.</h1>
+
   </div>
+
   <div class="faixa-cicloide">
+
     <svg id="svg-cicloide" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+
       <line id="cicloide-base"></line>
+
       <path id="cicloide-guia"></path>
+
       <path id="cicloide-rastro"></path>
+
       <circle id="cicloide-roda"></circle>
+
       <line id="cicloide-raio"></line>
+
       <circle id="cicloide-eixo"></circle>
+
       <circle id="cicloide-ponto"></circle>
+
     </svg>
+
     <button class="cicloide-controle" type="button" aria-label="Pausar animação da cicloide" aria-pressed="false" title="Pausar animação"><span aria-hidden="true">Ⅱ</span></button>
+
   </div>
+
 </section>
+
 <!-- Destaques e calendário -->
+
 <section aria-labelledby="destaques-title" class="spotlights section-space" id="destaques">
+
 <div class="container"><header class="section-title">
+
 <p class="eyebrow">EM EVIDÊNCIA</p>
+
 <h2 id="destaques-title">Destaques e notícias</h2>
+
 <p>Imagens, projetos e notícias da Matemática no Campus Porto Velho Calama.</p>
+
 </header>
+
 <div class="spotlights-layout"><div class="spotlights-primary">
+
 <div class="spotlights-mosaic" id="noticias-destaques"><article class="mosaic-card mosaic-featured">
+
 <a aria-label="Ler notícia: Desafio de Matemática Calama: prova em 10 de novembro" class="mosaic-card-link" href="noticia.html?slug=desafio-2026">
+
 <div class="mosaic-visual mosaic-visual-photo mosaic-visual-local">
+
 <img alt="Identidade visual do Desafio de Matemática Calama 2026" decoding="async" loading="eager" src="imagens/desafio-calama-banner.webp"/>
+
 </div>
+
 <div class="mosaic-body">
+
 <span class="label">COMPETIÇÃO DO CAMPUS</span>
+
 <h3>Desafio de Matemática Calama: prova em 10 de novembro</h3>
+
 <p>Confira as orientações para a competição do campus.</p>
+
 <span class="mosaic-link">Ler notícia <span aria-hidden="true">↗</span></span>
+
 </div>
+
 </a>
+
 </article><article class="mosaic-card">
+
 <a aria-label="Ler notícia: TOM: preparação para as olimpíadas de Matemática" class="mosaic-card-link" href="noticia.html?slug=tom">
+
 <div class="mosaic-visual mosaic-visual-photo mosaic-visual-local">
+
 <img alt="Estudantes e professores participantes de atividades de Matemática no campus" decoding="async" loading="lazy" src="imagens/tom.jpeg"/>
+
 </div>
+
 <div class="mosaic-body">
+
 <span class="label">PROJETO DE ENSINO</span>
+
 <h3>TOM: preparação para as olimpíadas de Matemática</h3>
+
 <p>Aulas e resolução de problemas além da sala de aula.</p>
+
 <span class="mosaic-link">Ler notícia <span aria-hidden="true">↗</span></span>
+
 </div>
+
 </a>
+
 </article><article class="mosaic-card">
+
 <a aria-label="Ler notícia: Matemática Sem Fronteiras: aprender em equipe" class="mosaic-card-link" href="noticia.html?slug=msf">
+
 <div class="mosaic-visual mosaic-visual-photo mosaic-visual-local">
+
 <img alt="Estudantes e professores reunidos em atividade acadêmica" decoding="async" loading="lazy" src="imagens/msf.jpeg"/>
+
 </div>
+
 <div class="mosaic-body">
+
 <span class="label">COMPETIÇÃO POR EQUIPES</span>
+
 <h3>Matemática Sem Fronteiras: aprender em equipe</h3>
+
 <p>Conheça uma competição que valoriza o trabalho coletivo.</p>
+
 <span class="mosaic-link">Ler notícia <span aria-hidden="true">↗</span></span>
+
 </div>
+
 </a>
+
 </article><article class="mosaic-card">
+
 <a aria-label="Ler notícia: Mostra de Matemática: aprender com jogos e experiências" class="mosaic-card-link" href="noticia.html?slug=mostra">
+
 <div class="mosaic-visual mosaic-visual-photo mosaic-visual-local">
+
 <img alt="Professores apresentam jogos e materiais na Mostra de Matemática" decoding="async" loading="lazy" src="imagens/mostra_matematica.jpeg"/>
+
 </div>
+
 <div class="mosaic-body">
+
 <span class="label">EXTENSÃO</span>
+
 <h3>Mostra de Matemática: aprender com jogos e experiências</h3>
+
 <p>Jogos e atividades aproximam a Matemática do público.</p>
+
 <span class="mosaic-link">Ler notícia <span aria-hidden="true">↗</span></span>
+
 </div>
+
 </a>
+
 </article></div>
+
 <div class="spotlights-more"><a href="noticias.html">Ver todas as notícias <span aria-hidden="true">→</span></a></div>
+
 </div><aside aria-labelledby="calendar-title" class="calendar">
+
 <div class="calendar-head"><span class="eyebrow">AGENDA MATEMÁTICA</span><h2 id="calendar-title">Calendário</h2><p>Competições e eventos</p></div>
+
 <div aria-live="polite" id="calendar-events"></div>
+
 </aside></div></div>
+
 </section>
+
 <!-- Projetos com páginas individuais -->
+
 <section aria-labelledby="projetos-title" class="projects section-space" id="projetos">
+
 <div class="container">
+
 <header class="section-title section-title-narrow"><p class="eyebrow">ENSINO, PESQUISA E EXTENSÃO</p><h2 id="projetos-title">Projetos</h2><p>Iniciativas que estimulam a aprendizagem, a investigação e a participação dos estudantes.</p></header>
+
 <div class="projects-grid">
+
 <article class="project-card"><div class="project-media project-media-photo"><img alt="Professores reunidos em atividade acadêmica no campus" decoding="async" loading="lazy" src="imagens/professores.jpeg"/></div><div class="project-card-content"><span class="label">PESQUISA</span><h3>Pesquisa em Matemática</h3><p>Um espaço reservado para a divulgação de estudos e projetos de pesquisa desenvolvidos no campus.</p><a class="text-arrow" data-pending-page="Pesquisa em Matemática" href="pesquisa.html">Página do projeto <span aria-hidden="true">↗</span></a></div></article>
+
 <article class="project-card project-card-featured"><div class="project-media project-media-photo"><img alt="Equipe e estudantes ligados às atividades de Matemática" decoding="async" loading="lazy" src="imagens/tom.jpeg"/></div><div class="project-card-content"><span class="label">ENSINO</span><h3>Treinamento Olímpico em Matemática (TOM)</h3><p>Aulas extracurriculares, resolução de problemas e aprofundamento matemático para competições.</p><a class="text-arrow" href="tom.html">Conhecer o TOM <span aria-hidden="true">↗</span></a></div></article>
-<article class="project-card"><div class="project-media project-media-abstract"><span aria-hidden="true">f(x)</span></div><div class="project-card-content"><span class="label">ENSINO</span><h3>Enemat — Matemática para o Enem</h3><p>Iniciativa voltada à preparação e ao fortalecimento dos conhecimentos matemáticos para o Enem.</p><a class="text-arrow" href="enemat.html">Página do projeto <span aria-hidden="true">↗</span></a></div></article>
+
+<article class="project-card"><div class="project-media project-media-photo" style="background:#fff; padding:14px 16px; box-sizing:border-box;"><img alt="Logomarca do ENEMAT — Aulas de Matemática para o Enem" decoding="async" loading="lazy" src="imagens/Logo_enemat.png" style="display:block; width:100%; height:100%; object-fit:contain; object-position:center;"/></div><div class="project-card-content"><span class="label">ENSINO</span><h3>Enemat — Matemática para o Enem</h3><p>Iniciativa voltada à preparação e ao fortalecimento dos conhecimentos matemáticos para o Enem.</p><a class="text-arrow" href="enemat.html">Página do projeto <span aria-hidden="true">↗</span></a></div></article>
+
 <article class="project-card"><div class="project-media project-media-photo"><img alt="Professores com jogos e materiais matemáticos em uma mostra" decoding="async" loading="lazy" src="imagens/mostra_matematica.jpeg"/></div><div class="project-card-content"><span class="label">EXTENSÃO</span><h3>Mostra de Matemática</h3><p>Atividade de divulgação e valorização da Matemática em referência ao Dia Nacional da Matemática.</p><a class="text-arrow" href="mostra-matematica.html">Página do projeto <span aria-hidden="true">↗</span></a></div></article>
+
 </div>
+
 </div>
+
 </section>
+
 <!-- Competições: sem filtros, busca ou barra secundária -->
+
 <section aria-labelledby="competicoes-title" class="competitions section-space" id="competicoes">
+
 <div class="container">
+
 <header class="section-title section-title-light"><p class="eyebrow light">DESAFIOS E OPORTUNIDADES</p><h2 id="competicoes-title">Competições matemáticas</h2><p>Conheça as competições acompanhadas pelo campus. Cada uma terá sua própria página de informações.</p></header>
+
 <div class="competitions-grid">
+
 <article class="competition-card"><span class="competition-mark">01 <i>CM</i></span><div class="competition-logo competition-logo--canguru"><img alt="Logomarca do Concurso Canguru de Matemática Brasil" decoding="async" loading="lazy" src="imagens/canguru-matematica.webp"/></div><h3>Concurso Canguru de Matemática Brasil</h3><p>Desafios de lógica e raciocínio que incentivam uma relação criativa com a Matemática.</p><a href="canguru.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 <article class="competition-card"><span class="competition-mark">02 <i>OMIF</i></span><div class="competition-logo competition-logo--omif"><img alt="Logomarca da Olimpíada de Matemática das Instituições Federais" decoding="async" loading="lazy" src="imagens/omif.webp"/></div><h3>Olimpíada de Matemática das Instituições Federais (OMIF)</h3><p>Competição que mobiliza estudantes das instituições da Rede Federal de Educação.</p><a href="omif.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 <article class="competition-card"><span class="competition-mark">03 <i>JPJ</i></span><div class="competition-logo competition-logo--jacob"><img alt="Logomarca da Competição Jacob Palis Júnior de Matemática" decoding="async" loading="lazy" src="imagens/jacob-palis-junior.webp"/></div><h3>Competição Jacob Palis Júnior</h3><p>Problemas que estimulam o pensamento matemático e a resolução de desafios.</p><a data-pending-page="Competição Jacob Palis Júnior" href="jacob-palis-junior.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 <article class="competition-card"><span class="competition-mark">04 <i>OMM</i></span><div class="competition-logo competition-logo--mandacaru"><img alt="Logomarca da Olimpíada Mandacaru de Matemática" decoding="async" loading="lazy" src="imagens/olimpiada-mandacaru.webp"/></div><h3>Olimpíada Mandacaru de Matemática</h3><p>Desafios que incentivam a criatividade, o raciocínio lógico e a resolução de problemas matemáticos.</p><a data-pending-page="Olimpíada Mandacaru de Matemática" href="olimpiada-mandacaru.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 <article class="competition-card"><span class="competition-mark">05 <i>OBMEP</i></span><div class="competition-logo competition-logo--obmep"><img alt="Logomarca da Olimpíada Brasileira de Matemática das Escolas Públicas" decoding="async" loading="lazy" src="imagens/obmep.webp"/></div><h3>Olimpíada Brasileira de Matemática das Escolas Públicas (OBMEP)</h3><p>Uma das principais olimpíadas escolares de Matemática do país, com diferentes etapas.</p><a data-pending-page="OBMEP" href="obmep.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 <article class="competition-card"><span class="competition-mark">06 <i>MSF</i></span><div class="competition-logo competition-logo--msf"><img alt="Logomarca da Olimpíada Internacional Matemática Sem Fronteiras" decoding="async" loading="lazy" src="imagens/msf.webp"/></div><h3>Matemática Sem Fronteiras</h3><p>Competição realizada por equipes, com ênfase na colaboração e na solução de problemas.</p><a href="matematica-sem-fronteiras.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 <article class="competition-card"><span class="competition-mark">07 <i>DC</i></span><div class="competition-logo competition-logo--desafio"><img alt="Identidade visual do Desafio de Matemática Calama 2026" decoding="async" loading="lazy" src="imagens/desafio-calama-banner.webp"/></div><h3>Desafio de Matemática Calama</h3><p>Competição do próprio campus para estimular o estudo e a participação em Matemática.</p><a data-alt-url="https://desafiomatematicacalama.netlify.app/" href="desafio-calama.html">Conhecer competição <span aria-hidden="true">↗</span></a></article>
+
 </div>
+
 </div>
+
 </section>
+
 <!-- Seção inteira clicável para futura página -->
+
 <section aria-label="Estudantes premiados" class="awards" id="premiados">
+
 <a class="awards-link" href="premiados.html">
-<div class="container awards-layout">
+
+<div class="container awards-layout awards-layout-with-mosaic">
+
 <span aria-hidden="true" class="awards-icon">✦</span>
+
 <div><p class="eyebrow">CONQUISTAS QUE INSPIRAM</p><h2>Premiados</h2><p>Medalhas, menções honrosas e histórias de estudantes do IFRO Campus Calama. Um espaço dedicado ao reconhecimento de nossos talentos.</p></div>
-<span aria-hidden="true" class="awards-go">↗</span>
+
+<span class="awards-visual" aria-hidden="true">
+<span class="awards-mosaic"><img src="imagens/premiados.png" alt="" loading="lazy" decoding="async"/></span>
+<span class="awards-go">↗</span>
+</span>
+
 </div>
+
 </a>
+
 </section>
+
 </main>
+
 <footer class="footer">
+
 <div class="container footer-layout">
+
 <div class="footer-brand">
 
 <img alt="Matemática Campus Calama" height="458" src="imagens/logo-matematica-calama.webp" width="1600"/>
+
 <p>Portal de projetos, competições e conquistas em Matemática do IFRO Campus Porto Velho Calama.</p>
+
 </div>
+
 <div class="footer-col">
+
 <h2>Navegação</h2>
+
 <a href="index.html">Home</a>
+
 <a href="#destaques">Destaques</a>
+
 <a href="noticias.html">Notícias</a>
+
 <a href="#projetos">Projetos</a>
+
 <a href="#competicoes">Competições</a>
+
 <a href="premiados.html">Premiados</a>
+
 </div>
+
 <div class="footer-col">
+
 <h2>Projetos</h2>
+
 <a data-pending-page="Pesquisa em Matemática" href="pesquisa.html">Pesquisa em Matemática</a>
+
 <a href="tom.html">Treinamento Olímpico (TOM)</a>
+
 <a href="enemat.html">Enemat — Matemática para o Enem</a>
+
 <a href="mostra-matematica.html">Mostra de Matemática</a>
+
 </div>
+
 <div class="footer-col footer-competitions">
+
 <h2>Competições</h2>
+
 <a href="canguru.html">Canguru Matemática Brasil</a>
+
 <a href="omif.html">OMIF</a>
+
 <a data-pending-page="Competição Jacob Palis Júnior" href="jacob-palis-junior.html">Jacob Palis Júnior</a>
+
 <a data-pending-page="Olimpíada Mandacaru de Matemática" href="olimpiada-mandacaru.html">Olimpíada Mandacaru de Matemática</a>
+
 <a href="obmep.html">OBMEP</a>
+
 <a href="matematica-sem-fronteiras.html">Matemática Sem Fronteiras</a>
+
 <a data-alt-url="https://desafiomatematicacalama.netlify.app/" href="desafio-calama.html">Desafio de Matemática Calama</a>
+
 </div>
+
 </div>
+
 <div class="container footer-bottom">
+
 <span>© <span id="copyright-year">2026</span> Matemática Campus Calama. Todos os direitos reservados.</span>
+
 <span>Instituto Federal de Rondônia · Campus Porto Velho Calama</span>
+
 </div>
+
 </footer>
+
 <!-- Para páginas ainda não criadas: mantém os links planejados sem apresentar erro 404. -->
+
 <dialog aria-labelledby="pending-title" class="pending-dialog" id="pending-dialog">
+
 <button aria-label="Fechar aviso" class="dialog-close" data-close-dialog="" type="button">×</button>
+
 <div aria-hidden="true" class="dialog-symbol">∑</div>
+
 <p class="eyebrow">MATEMÁTICA CAMPUS CALAMA</p>
+
 <h2 id="pending-title">Página em preparação</h2>
+
 <p>Estamos preparando a página <strong id="pending-name"></strong> para reunir informações, orientações e links úteis.</p>
+
 <div class="dialog-actions"><a class="button button-navy" hidden="" href="#" id="pending-alt" rel="noopener noreferrer" target="_blank">Visitar site do evento ↗</a><button class="button button-light" data-close-dialog="" type="button">Voltar à página</button></div>
+
 </dialog>
+
 <script>
+
     // Menus: navegação responsiva, acessível por teclado e clique.
+
     const menuButton = document.querySelector('.mobile-toggle');
+
     const siteNav = document.querySelector('.site-nav');
+
     const submenuButtons = [...document.querySelectorAll('[data-menu-toggle]')];
+
     function closeSubmenus(except = null) {
+
       submenuButtons.forEach(button => {
+
         if (button !== except) {
+
           button.setAttribute('aria-expanded', 'false');
+
           button.closest('.has-dropdown').classList.remove('is-open');
+
         }
+
       });
+
     }
+
     menuButton.addEventListener('click', () => {
+
       const open = menuButton.getAttribute('aria-expanded') !== 'true';
+
       menuButton.setAttribute('aria-expanded', String(open));
+
       menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+
       siteNav.classList.toggle('nav-open', open);
+
       if (!open) closeSubmenus();
+
     });
+
     submenuButtons.forEach(button => button.addEventListener('click', () => {
+
       const open = button.getAttribute('aria-expanded') === 'true';
+
       closeSubmenus(button);
+
       button.setAttribute('aria-expanded', String(!open));
+
       button.closest('.has-dropdown').classList.toggle('is-open', !open);
+
     }));
+
     document.addEventListener('click', event => {
+
       if (!event.target.closest('.site-nav')) closeSubmenus();
+
     });
+
     document.addEventListener('keydown', event => {
+
       if (event.key === 'Escape') {
+
         closeSubmenus();
+
         if (siteNav.classList.contains('nav-open')) menuButton.click();
+
       }
+
     });
+
     siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+
       closeSubmenus();
+
       if (siteNav.classList.contains('nav-open')) menuButton.click();
+
     }));
 
     // Calendário editável: preencha o dia em data (AAAA-MM-DD) quando divulgado.
+
     // Até lá, informe ano e mês (AAAA-MM) sem exibir etiquetas provisórias.
+
     const eventos = [
+
       {
+
         data: '2026-12-15', mesApenas: false,
+
         nome: 'Lista de premiados OBMEP 2026',
+
         detalhe: 'Terça-feira · 15 de dezembro de 2026',
+
         url: 'https://www.obmep.org.br/index.htm'
-      },
-            
-      {
-          data: '2027-03-18', mesApenas: false,
-          nome: 'Concurso Canguru de Matemática Brasil 2027',
-          detalhe: 'Quinta-feira · 18 de março de 2027',
-          url: 'canguru.html'
+
       },
 
       {
+
+          data: '2027-03-18', mesApenas: false,
+
+          nome: 'Concurso Canguru de Matemática Brasil 2027',
+
+          detalhe: 'Quinta-feira · 18 de março de 2027',
+
+          url: 'canguru.html'
+
+      },
+
+      {
+
         data: '2027-06', mesApenas: true,
+
         nome: '1ª FASE OBMEP 2027',
+
         url: 'https://www.obmep.org.br/index.htm'
+
       }
+
     ];
+
     const meses = ['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'];
+
     const calendar = document.getElementById('calendar-events');
+
     // Exibe a programação informada, incluindo registros de eventos anteriores.
+
     eventos.sort((a,b) => a.data.localeCompare(b.data)).forEach(evento => {
+
       const [ano,mes,dia] = evento.data.split('-');
+
       const item = document.createElement('article'); item.className = 'calendar-event';
+
       const when = document.createElement('div'); when.className = 'calendar-date';
+
       if (evento.mesApenas) {
+
         when.classList.add('calendar-date-month');
+
         when.innerHTML = `<strong>${meses[Number(mes)-1]}</strong><small>${ano}</small>`;
+
       } else {
+
         when.innerHTML = `<span>${meses[Number(mes)-1]}</span><strong>${Number(dia)}</strong><small>${ano}</small>`;
+
       }
+
       const info = document.createElement('div'); info.className = 'calendar-info';
+
       const titulo = document.createElement('h3');
+
       const link = document.createElement('a');
+
       link.href = evento.url; link.textContent = evento.nome + ' ↗';
+
       if (evento.paginaPendente) link.dataset.pendingPage = evento.paginaPendente;
+
       else if (/^https?:\/\//i.test(evento.url)) { link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+
       titulo.append(link);
+
       info.append(titulo);
+
       if (evento.detalhe) {
+
         const detalhe = document.createElement('p');
+
         detalhe.textContent = evento.detalhe;
+
         info.append(detalhe);
+
       }
+
       item.append(when,info); calendar.append(item);
+
     });
 
     // Links das páginas ainda em desenvolvimento: não levam a um erro 404.
+
     // Ao criar uma página, basta remover data-pending-page de seus links.
+
     const dialog = document.getElementById('pending-dialog');
+
     const dialogName = document.getElementById('pending-name');
+
     const altLink = document.getElementById('pending-alt');
+
     document.querySelectorAll('[data-pending-page]').forEach(link => {
+
       link.addEventListener('click', e => {
+
         e.preventDefault();
+
         dialogName.textContent = link.dataset.pendingPage;
+
         const alt = link.dataset.altUrl;
+
         altLink.hidden = !alt;
+
         if (alt) altLink.href = alt;
+
         if (typeof dialog.showModal === 'function') dialog.showModal();
+
         else dialog.setAttribute('open','');
+
       });
+
     });
+
     document.querySelectorAll('[data-close-dialog]').forEach(b => b.addEventListener('click', () => dialog.close()));
+
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+
     document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
   </script>
 
   <!-- Movimento vetorial da cicloide: roda + ponto gerador + curva (sem mover textos). -->
+
   <script>
+
   (() => {
+
     const section = document.querySelector('.banner-matematica');
+
     const svg = section && section.querySelector('#svg-cicloide');
+
     if (!svg) return;
+
     const element = id => svg.querySelector('#' + id);
+
     const base = element('cicloide-base');
+
     const guia = element('cicloide-guia');
+
     const rastro = element('cicloide-rastro');
+
     const roda = element('cicloide-roda');
+
     const raio = element('cicloide-raio');
+
     const eixo = element('cicloide-eixo');
+
     const ponto = element('cicloide-ponto');
+
     const botao = section.querySelector('.cicloide-controle');
+
     let width = 0, height = 0, radius = 0, baseline = 0, xStart = 0, maxTheta = 0;
+
     let elapsed = 0, lastFrame = performance.now(), running = true;
+
     let cycleMs = 36000;
 
     function position(t) {
+
       // True cycloid, traced by a point on a circle rolling without slipping.
+
       return [xStart + radius * (t - Math.sin(t)), baseline - radius * (1 - Math.cos(t))];
+
     }
+
     function pathUntil(t) {
+
       const segments = Math.max(1, Math.ceil(t / 0.065));
+
       let d = '';
+
       for (let i = 0; i <= segments; i++) {
+
         const xy = position(t * i / segments);
+
         d += (i === 0 ? 'M' : 'L') + xy[0].toFixed(2) + ' ' + xy[1].toFixed(2) + ' ';
+
       }
+
       return d;
+
     }
+
     function recalculate() {
+
       const rect = svg.getBoundingClientRect();
+
       if (rect.width <= 0 || rect.height <= 0) return;
+
       width = rect.width;
+
       height = rect.height;
+
       svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+
       radius = Math.min(Math.max(width / 34, 22), 46, (height - 26) / 2);
+
       baseline = height - 13;
+
       xStart = radius + 7;
+
       maxTheta = Math.max(0, (width - xStart - radius - 7) / radius);
+
       // Slow rolling: about 41 CSS pixels per second, regardless of screen size.
+
       cycleMs = Math.max(16000, width / 41 * 1000);
+
       base.setAttribute('x1', '1');
+
       base.setAttribute('y1', baseline);
+
       base.setAttribute('x2', width - 1);
+
       base.setAttribute('y2', baseline);
+
       guia.setAttribute('d', pathUntil(maxTheta));
+
       roda.setAttribute('r', radius);
+
       eixo.setAttribute('r', 2.4);
+
       ponto.setAttribute('r', 3.5);
+
     }
+
     function render(t) {
+
       const cx = xStart + radius * t;
+
       const cy = baseline - radius;
+
       const [px, py] = position(t);
+
       roda.setAttribute('cx', cx);
+
       roda.setAttribute('cy', cy);
+
       eixo.setAttribute('cx', cx);
+
       eixo.setAttribute('cy', cy);
+
       raio.setAttribute('x1', cx);
+
       raio.setAttribute('y1', cy);
+
       raio.setAttribute('x2', px);
+
       raio.setAttribute('y2', py);
+
       ponto.setAttribute('cx', px);
+
       ponto.setAttribute('cy', py);
+
       rastro.setAttribute('d', pathUntil(t));
+
     }
+
     function frame(now) {
+
       const dt = Math.max(0, Math.min(90, now - lastFrame));
+
       lastFrame = now;
+
       if (running && !document.hidden) elapsed += dt;
+
       if (!width) recalculate();
+
       if (width) {
+
         const phase = (elapsed % (cycleMs + 900)) / cycleMs;
+
         render(maxTheta * Math.min(1, phase));
+
       }
+
       requestAnimationFrame(frame);
+
     }
+
     botao.addEventListener('click', () => {
+
       running = !running;
+
       botao.setAttribute('aria-pressed', String(!running));
+
       botao.setAttribute('aria-label', running ? 'Pausar animação da cicloide' : 'Reproduzir animação da cicloide');
+
       botao.title = running ? 'Pausar animação' : 'Reproduzir animação';
+
       botao.querySelector('span').textContent = running ? 'Ⅱ' : '▶';
+
     });
+
     window.addEventListener('resize', () => {
+
       recalculate();
+
       elapsed = 0;
+
       lastFrame = performance.now();
+
     }, { passive: true });
+
     recalculate();
+
     requestAnimationFrame(frame);
+
   })();
+
   </script>
+
 <script src="noticias.js?v=1" defer></script>
+
 </body>
+
 </html>
