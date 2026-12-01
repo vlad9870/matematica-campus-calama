@@ -288,7 +288,11 @@ a:focus-visible, button:focus-visible { outline:3px solid #dfae56; outline-offse
   .calendar-event {padding:19px 15px;}
 }
 /* Ajustes finos do enquadramento das fotografias */
-.mosaic-card:nth-child(3) .mosaic-visual-local img {object-position:center 75%;}
+.mosaic-card:nth-child(3) .mosaic-visual-local img {
+    object-fit: contain;
+    object-position: center;
+    background: #ffffff;
+}
 .mosaic-card:nth-child(4) .mosaic-visual-local img {object-position:center 65%;}
 .project-card:nth-child(4) .project-media-photo img {object-position:center 30%;}
 /* ===== HOME V5 • Notícias com fotografias amplas, inspiradas na abordagem editorial da OBMEP ===== */
