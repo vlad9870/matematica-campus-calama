@@ -48,9 +48,9 @@
 .om-photo-composition::before { content:""; position:absolute; z-index:-1; width:74%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle,#e4f7f0 0%,#eff9f6 65%,transparent 73%); left:13%; top:7%; }
 .om-campus-photo { position:absolute; margin:0; overflow:hidden; border:5px solid var(--om-mint); border-radius:22px; background:#fff; padding:5px; box-shadow:0 15px 34px #174d381e; }
 .om-campus-photo img { display:block; width:100%; height:100%; object-fit:cover; border-radius:12px; }
-.om-campus-photo-one { left:1.5%; top:5%; width:57%; height:52%; transform:rotate(-3deg); z-index:1; }
-.om-campus-photo-two { right:1%; top:15%; width:51%; height:50%; transform:rotate(3deg); z-index:2; }
-.om-campus-photo-three { left:25%; top:51%; width:57%; height:45%; transform:rotate(-1.7deg); z-index:3; }
+.om-campus-photo-one { left:0%; top:5%; width:57%; height:52%; transform:rotate(-3deg) ; z-index:1; }
+.om-campus-photo-two { right:-5%; top:15%; width:51%; height:60%; transform:rotate(3deg); z-index:2; }
+.om-campus-photo-three { left:25%; top:51%; width:57%; height:60%; transform:rotate(-1.7deg); z-index:3; }
 
 .om-edition { padding:48px 0 54px; background:#f1f7f8; }
 .om-edition-layout { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(300px,.78fr); gap:60px; align-items:center; }
@@ -178,3 +178,4 @@
   .om-cta-actions .om-btn-dark,
   .om-cta-actions .om-official-link { transition: none; }
 }
+
