@@ -524,42 +524,45 @@
 
     // Até lá, informe ano e mês (AAAA-MM) sem exibir etiquetas provisórias.
 
+    // Calendário da Home: somente eventos com datas confirmadas nos canais oficiais.
+    // Mantenha os registros em ordem cronológica; a lista exibe os três próximos.
     const eventos = [
-
       {
-
         data: '2026-12-15', mesApenas: false,
-
         nome: 'Lista de premiados OBMEP 2026',
-
         detalhe: 'Terça-feira · 15 de dezembro de 2026',
-
-        url: 'https://www.obmep.org.br/index.htm'
-
+        url: 'https://www.obmep.org.br/calendario.htm'
       },
-
       {
-
-          data: '2027-03-18', mesApenas: false,
-
-          nome: 'Concurso Canguru de Matemática Brasil 2027',
-
-          detalhe: 'Quinta-feira · 18 de março de 2027',
-
-          url: 'canguru.html'
-
+        data: '2027-03-12', mesApenas: false,
+        nome: 'Canguru 2027 — fim das inscrições',
+        detalhe: 'Sexta-feira · 12 de março de 2027 · inscrições das escolas',
+        url: 'https://www.cangurudematematicabrasil.com.br/pt-br'
       },
-
       {
-
-        data: '2027-06', mesApenas: true,
-
-        nome: '1ª FASE OBMEP 2027',
-
-        url: 'https://www.obmep.org.br/index.htm'
-
+        data: '2027-03-18', mesApenas: false,
+        nome: 'Concurso Canguru de Matemática 2027',
+        detalhe: 'Quinta-feira · 18 de março de 2027 · prova oficial',
+        url: 'canguru.html'
+      },
+      {
+        data: '2027-05-17', mesApenas: false,
+        nome: 'Matemática sem Fronteiras — inscrições',
+        detalhe: 'Segunda-feira · 17 de maio de 2027 · prazo final',
+        url: 'https://www.matematicasemfronteiras.org/regulamento.html'
+      },
+      {
+        data: '2027-05-18', mesApenas: false,
+        nome: 'Matemática sem Fronteiras 2027 — provas',
+        detalhe: 'Aplicação de 18 a 25 de maio de 2027',
+        url: 'https://www.matematicasemfronteiras.org/regulamento.html'
+      },
+      {
+        data: '2027-06-01', mesApenas: false,
+        nome: 'Canguru 2027 — resultados gerais',
+        detalhe: 'Terça-feira · 1º de junho de 2027',
+        url: 'https://www.cangurudematematicabrasil.com.br/pt-br'
       }
-
     ];
 
     const meses = ['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'];
@@ -568,7 +571,20 @@
 
     // Exibe a programação informada, incluindo registros de eventos anteriores.
 
-    eventos.sort((a,b) => a.data.localeCompare(b.data)).forEach(evento => {
+    // Datas locais do visitante evitam que eventos passados ocupem o calendário.
+    const agora = new Date();
+    const hoje = [agora.getFullYear(), String(agora.getMonth() + 1).padStart(2, '0'), String(agora.getDate()).padStart(2, '0')].join('-');
+    const proximosEventos = eventos.filter(evento => evento.data >= hoje)
+      .sort((a, b) => a.data.localeCompare(b.data))
+      .slice(0, 3);
+
+    if (proximosEventos.length === 0) {
+      const aviso = document.createElement('p');
+      aviso.textContent = 'Novas datas oficiais serão divulgadas em breve.';
+      calendar.append(aviso);
+    }
+
+    proximosEventos.forEach(evento => {
 
       const [ano,mes,dia] = evento.data.split('-');
 
